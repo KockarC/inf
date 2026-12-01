@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objektorientierung – Informatik</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#26344b;background:#f5f9fd}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(180deg,#f4f9ff,#eaf3fd)}main{max-width:900px;margin:0 auto;padding:clamp(28px,6vw,65px) 20px}a{color:#315b89}h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:24px 0 8px}p{color:#60718a;line-height:1.45}.panel{background:white;border:1px solid #dbe7f4;border-radius:24px;padding:24px;box-shadow:0 12px 32px #325b8914;margin-top:28px}video{display:block;width:100%;border-radius:12px;background:#172333}h2{margin-top:0;font-size:1.25rem}
+</style>
+</head>
+<body><main>
+<a href="../">← Zurück zur Übersicht</a>
+<h1>Objektorientierung</h1>
+<p>Erklärvideos und Lernmaterialien</p>
+<section class="panel">
+<h2>Video zur Objektorientierung</h2>
+<video id="video" controls playsinline preload="metadata" src="./video.mp4">Dein Browser unterstützt keine Videowiedergabe.</video>
+<p id="status" role="status" hidden>Das Video ist derzeit noch nicht verfügbar.</p>
+<script>document.getElementById("video").addEventListener("error",function(){this.hidden=true;this.style.display="none";document.getElementById("status").hidden=false});</script>
+</section>
+</main></body>
+</html>
